@@ -8,7 +8,7 @@ labels = {0: "Ben", 1: "Yatay Cizgili Desen", 2: "Dikey Cizgili Desen", 3: "Duz 
 
 confidence_threshold = 50.0  
 
-video_path = r"C:\Users\user\Desktop\BilgisayarlaGormeVideolari\deneme2.mp4"
+video_path = r""
 
 
 cap = cv2.VideoCapture(video_path)
@@ -43,4 +43,5 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+
 
