@@ -1,0 +1,6 @@
+0 Ben
+1 Yatay Cizgili Desen
+2 Dikey Cizgili Desen
+3 Duz Kiyafet (Desensiz)
+4 Kareli
+5 Puantiyeli
