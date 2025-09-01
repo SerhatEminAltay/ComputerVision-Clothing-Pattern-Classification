@@ -7,8 +7,8 @@ from tensorflow.keras.layers import Dense, Conv2D, MaxPooling2D, Flatten, Dropou
 from sklearn.model_selection import train_test_split
 import matplotlib.pyplot as plt
 
-dataset_path = r"C:\Users\user\Desktop\EnİyiTanıyan1\myData"
-label_file_path = r"C:\Users\user\Desktop\EnİyiTanıyan1\label.txt"
+dataset_path = r""
+label_file_path = r""
 
 labels = {}
 with open(label_file_path, 'r') as f:
@@ -127,4 +127,5 @@ print("\nEğitim Sonuçları:")
 print(f"Accuracy: {final_metrics['accuracy']:.4f}")
 print(f"Precision: {final_metrics['precision']:.4f}")
 print(f"Recall: {final_metrics['recall']:.4f}")
+
 print(f"IoU: {final_metrics['iou']:.4f}")
